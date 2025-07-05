@@ -1,10 +1,10 @@
 # PRD for BE1.1_CW
 
 * MongoDB:
-- It is a document based database. 
-- It's stores data in collections and documents.
-- A collection is a group of MongoDB documents.
-- A document is set of key-value pairs.
+1. It is a document based database. 
+2. It's stores data in collections and documents.
+3. A collection is a group of MongoDB documents.
+4. A document is set of key-value pairs.
 
 * Steps for how to create mongoose model:
 1. Install json and mongoose packages.
