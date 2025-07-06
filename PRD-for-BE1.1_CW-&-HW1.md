@@ -1,4 +1,4 @@
-# PRD for BE1.1_CW
+# PRD for BE1.1_CW & HW1
 
 * MongoDB:
 1. It is a document based database. 
