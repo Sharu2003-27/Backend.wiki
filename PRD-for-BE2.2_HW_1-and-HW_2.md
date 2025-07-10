@@ -8,4 +8,4 @@
 * In the index.js file, imported the database connection file and schema model using require().
 * Declared a function to find/query data from the database using Model.find(), findOne() method.
 * Used a try-catch block.
-* Called function and passed the arguments as per requirement.
+* Called the function and passed the arguments as per requirement.
