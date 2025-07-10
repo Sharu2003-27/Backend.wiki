@@ -1,4 +1,4 @@
-# PRD for BE2.2_HW_1 and HW_2
+# PRD for BE2.2_HW_1
 
 * Installed required packages like mongoose, dotenv, npm, etc.
 * Created the project folders and added files in a structured way.
