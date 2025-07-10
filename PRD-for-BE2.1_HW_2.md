@@ -1,11 +1,11 @@
 # PRD for BE2.1_HW_2
 
-* Installed required packages like mongoose, dotenv, npm, etc.
-* Created the project folders and added files in a structured way.
-* In the db folder, used the connect.js file to establish a connection between Node.js and MongoDB.
-* In the models folder, used the schema file to define and export the data model using mongoose.Schema.
-* Added the MongoDB connection string inside the .env file to keep it secure.
-* In the index.js file, imported the database connection file and schema model using require().
-* Declared a function to find/query data from the database using Model.find(), findOne() method.
-* Used a try-catch block.
-* Called the function and passed the arguments as per requirement.
+* Installed packages like json, npm, dotenv, mongoose library, etc
+* Created folders and inside folder created files.
+* In db folder created connect file to connect database.(from node.js to MongoDB).
+* In models folder created data model file to structure the data using schema.It is use for defining Mongoose schema and model. and export it.
+* In env file put the connecting string of MongoDB.
+* In index.js file create new the data. Imported connect file, Schema file for structure the data using require.
+* Declared function and write a code for new data using try-catch block.
+* Added new data to existing data.
+* Called function.
