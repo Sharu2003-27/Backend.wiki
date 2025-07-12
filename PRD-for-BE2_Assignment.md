@@ -21,7 +21,7 @@ project-folder/
 ├── models/
 │   └── car.models.js        # Mongoose schema/model
 │
-├── node_modules/            # Installed npm packages (auto-created)
+├── node_modules/            # Installed npm packages
 │
 ├── index.js                 # Main execution file
 │
