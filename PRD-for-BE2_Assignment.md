@@ -1,6 +1,6 @@
 # PRD for BE2_Assignment
 
-**MongoDB CRUD(Create, Read, Update, Delete) Operations with Mongoose**
+**MongoDB CRUD(Create, Read, Update, Delete) Operations with Mongoose-**
 
 * Installed required npm, dotenv packages, mongoose library, etc.
 * Created folders and inside db and models files.
