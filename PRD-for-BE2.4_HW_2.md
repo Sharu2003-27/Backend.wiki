@@ -8,6 +8,6 @@
 * Imported all required modules and initialized function.
 * Created Asynchronous Function for deleting data from MongoDB.
 * Used findByIdAndDelete() and Id is taken from MongoDB _id.
-* Used findOneAndDelete() to delete data by name.
+* Used findOneAndDelete() to delete data by phone number.
 * Called function and passed arguments.
  
