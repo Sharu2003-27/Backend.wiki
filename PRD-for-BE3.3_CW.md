@@ -1,5 +1,6 @@
 # PRD for BE3.3_CW
 
+**How to delete routes-**
 * Installed required express, npm packages.
 * Initialized the server using the express() method.
 * Created middleware app.use(express.json()) to handle incoming JSON data in POST requests.
