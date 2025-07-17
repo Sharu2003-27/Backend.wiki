@@ -9,4 +9,4 @@
 * Created a POST route to update data using a specific ID.
 * Created POST Route.Use app.post(path, callback). 
 * Used Object.assign() method to merge the existing object with the new data received from the request body.
-* Tested DELETE Route Using Postman.
+* Tested Route Using Postman.
