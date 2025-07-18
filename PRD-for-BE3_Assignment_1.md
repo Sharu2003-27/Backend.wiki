@@ -12,7 +12,7 @@
 * Created POST Route to add new album.
 * Used push() method to add new data to an array. 
 * Created DELETE Route to delete album using ID.
-* Used Splice() method to delete specific and how many id will delete.
+* Used Splice() method to remove album based on index.
 * Created POST route to update data using a specific ID.
 * Used Object.assign(target, source) method to merge the existing object with the new data received from the request body.
 * Created GET Routes to read all album data.
