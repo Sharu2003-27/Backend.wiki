@@ -16,5 +16,5 @@
 * Created POST route to update data using a specific ID.
 * Used Object.assign(target, source) method to merge the existing object with the new data received from the request body.
 * Created GET Routes to read all album data.
-* Created Routes.Use app.post(path, callback).
+* Created routes using app.post(path, callback).
 * Tested all Routes Using Postman.
