@@ -4,6 +4,7 @@
 * Connects to MongoDB using initializeDatabase().
 * Uses a Movie model to interact with the database.
 * Applies express.json() middleware to handle JSON data.
+
 **API Endpoints:-**
 * Get movie by title.
 * Get all movies.
