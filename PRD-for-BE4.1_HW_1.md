@@ -11,7 +11,7 @@
 * Get restaurant by phone number → GET /restaurants/directory/:phoneNumber
 * Get restaurants by cuisine → GET /restaurants/cuisine/:cuisineName
 * Get restaurants by location → GET /restaurants/location/:restaurantLocation
-6. Includes internal functions to read by reservation and delivery status (no route yet).
-7. Returns JSON responses for success or error.
-8. Handles errors with appropriate HTTP status codes.
-9. Runs server on port 3000.
+5. Includes internal functions to read by reservation and delivery status (no route yet).
+6. Returns JSON responses for success or error.
+7. Handles errors with appropriate HTTP status codes.
+8. Runs server on port 3000.
