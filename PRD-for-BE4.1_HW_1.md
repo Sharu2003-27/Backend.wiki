@@ -10,7 +10,7 @@
 * Get restaurant by name → GET /restaurants/:restaurantName
 * Get restaurant by phone number → GET /restaurants/directory/:phoneNumber
 * Get restaurants by cuisine → GET /restaurants/cuisine/:cuisineName
-5. Get restaurants by location → GET /restaurants/location/:restaurantLocation
+* Get restaurants by location → GET /restaurants/location/:restaurantLocation
 6. Includes internal functions to read by reservation and delivery status (no route yet).
 7. Returns JSON responses for success or error.
 8. Handles errors with appropriate HTTP status codes.
