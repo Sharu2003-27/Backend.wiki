@@ -10,6 +10,6 @@ How to write API for POST-
 6. Used async/await for handling asynchronous operations efficiently.
 
 **Defined the API endpoint:**
-* POST → /movies — to add a new movie
+* POST → /restaurants— to add a new restaurant
 7. Set the server to run on PORT 3000.
 8. Tested the API using Postman.
