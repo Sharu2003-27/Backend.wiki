@@ -8,6 +8,7 @@
 4. Created the main server file to handle the POST request and route logic.
 5. Implemented proper status codes for success and error responses.
 6. Used async/await for handling asynchronous operations efficiently.
+
 **Defined the API endpoint:**
 * POST → /movies — to add a new movie
 7. Set the server to run on PORT 3000.
