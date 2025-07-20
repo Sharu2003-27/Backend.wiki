@@ -9,8 +9,8 @@
 * Get all hotels→ GET /hotels
 * Get hotel by name → GET /hotels/:hotelName
 * Get hotel by phone number → GET /hotels/directory/:phoneNumber
-* Get hotel by cuisine → GET /hotels/rating/:hotelRating
-* Get hotel by location → GET /hotels/category/:hotelCategory
+* Get hotel by rating → GET /hotels/rating/:hotelRating
+* Get hotel by category → GET /hotels/category/:hotelCategory
 5. Created function to read hotel data from the database based on different query parameters.
 6. Returns JSON responses for success or error.
 7. Handles errors with appropriate HTTP status codes.
