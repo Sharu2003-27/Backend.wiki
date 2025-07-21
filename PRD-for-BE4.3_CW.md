@@ -10,6 +10,6 @@ How to write API for DELETE-
 6. Used async/await function.
 
 **Defined the API endpoint:**
-* POST → /movies/:movieId— to delete movie.
+* DELETE → /movies/:movieId— to delete movie.
 7. Set the server to run on PORT 3000.
 8. Tested the DELETE API using Postman.
