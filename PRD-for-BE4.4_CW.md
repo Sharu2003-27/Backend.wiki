@@ -1,0 +1,15 @@
+# PRD for BE4.4_CW
+
+How to write API for update data-
+
+* Installed all required npm packages including Express and Mongoose.
+* Created a database connection file to establish a connection with MongoDB.
+* Designed a model schema to define the structure and data types for movies.
+* Created the main server file to handle the POST request and route logic.
+* Implemented proper status codes for success and error responses.
+* Used async/await function.
+
+**Defined the API endpoint:**
+POST → /movies/:movieId— to update data in movie.
+* Set the server to run on PORT 3000.
+* Tested the DELETE API using Postman.
