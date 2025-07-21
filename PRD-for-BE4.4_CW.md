@@ -10,6 +10,7 @@ How to write API for update data-
 * Used async/await function.
 
 **Defined the API endpoint:**
+
 POST → /movies/:movieId— to update data in movie.
 * Set the server to run on PORT 3000.
-* Tested the DELETE API using Postman.
+* Tested the POST API route using Postman.
