@@ -12,7 +12,7 @@
 * git add -A
 * git commit -m "initial commit"
 * git branch -M main
-* git remote add origin <github url>
+* git remote add origin `github url`
 * git push -u origin main
 4. Used Vercel  to host your web projects online.
 5. Imported project and deploy it.
