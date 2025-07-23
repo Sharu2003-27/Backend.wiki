@@ -24,3 +24,5 @@
 * DELETE /books/:bookId – Delete book by ID
 
 9. Tested all routes and functionalities using Postman to ensure correct API behavior.
+10. Pushed all created backend code on GitHub.
+11. Created backend hosted link on Vercel and deployed it. 
