@@ -13,14 +13,14 @@
 
 **API Endpoints:**
 
-POST /books – Add a new book
-GET /books – Get all books
-GET /books/:bookTitle – Get book by title
-GET /books/directory/:bookAuthor – Get books by author
-GET /books/genres/:bookGenre – Get books by genre
-GET /books/publishedYears/:bookPublishedYear – Get books by published year
-POST /books/:bookId – Update book rating by ID
-POST /books/title/:booktitle – Update year and rating by title
-DELETE /books/:bookId – Delete book by ID
+* POST /books – Add a new book
+* GET /books – Get all books
+* GET /books/:bookTitle – Get book by title
+* GET /books/directory/:bookAuthor – Get books by author
+* GET /books/genres/:bookGenre – Get books by genre
+* GET /books/publishedYears/:bookPublishedYear – Get books by published year
+* POST /books/:bookId – Update book rating by ID
+* POST /books/title/:booktitle – Update year and rating by title
+* DELETE /books/:bookId – Delete book by ID
 
 9. Tested all routes and functionalities using Postman to ensure correct API behavior.
