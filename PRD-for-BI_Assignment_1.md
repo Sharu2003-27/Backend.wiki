@@ -1,4 +1,4 @@
-# PRD for Meetup App-
+# PRD for  BI_Assignment_1(Meetup App)
 
 **Backend:**
 1. Installed required Express, Cors, Mongoose, npm packages to create the server and handle HTTP requests.
