@@ -1,4 +1,4 @@
-**PRD for Meetup App-**
+# PRD for Meetup App-
 
 **Backend:**
 1. Installed required Express, Cors, Mongoose, npm packages to create the server and handle HTTP requests.
