@@ -6,12 +6,12 @@
 3. Created a model schema file to define the structure and fields for the Recipe collection.
 4. Created a main file index.js to implement all backend logic and route handling. Initialized the server using the express().
 6. Used Cors to accept requests from different domains. Used middlewares, Started the server on port 3000.
-7. Used CRUD operations to create API and Tested all routes in POSTMAN. 
-8. Pushed backend code on GitHub and Created backend hosted link on Vercel and deployed it.
+7. Created CRUD API operations and tested all endpoints in Postman.
+8. Pushed backend code to GitHub and deployed it on Vercel, generating a hosted backend API lin.
 
 **Frontend:** 
 1. Installed required React, Vite, react-router-dom, bootstrap packages and Created React app using npm create vite@latest.
-2. Created Components: 
+2. Created Components to break the UI into small, reusable parts: 
 * components/Header.jsx → Displays search bar and navigation.
 * components/Footer.jsx → Shows footer section across all pages.
 * pages/EventsList.jsx → Renders filtered list of all events.
@@ -20,4 +20,4 @@
 * main.jsx → Entry point for React rendering.
 * useFetch.jsx → Custom hook for reusable API calls.
 3. Fetched data from backend hosted on Vercel.
-4. Pushed all code on GitHub and Created frontend hosted link on Vercel and deployed it.
+4. Pushed frontend code to GitHub and deployed it on Vercel, generating a live hosted link.
