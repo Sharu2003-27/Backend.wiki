@@ -3,12 +3,12 @@
 **Backend:**
 1. Installed required Express, Cors, Mongoose, npm packages to create the server and handle HTTP requests.
 2. Created a database connection file to connect the application with MongoDB using Mongoose.
-3. Created a model schema file to define the structure and fields for the Recipe collection.
+3. Created a model schema file to define the structure and fields for the meetup app collection.
 4. Created a main file index.js to implement all backend logic and route handling. Initialized the server using the express().
 6. Used Cors to accept requests from different domains. Used middlewares, Started the server on port 3000.
 7. Stored all backend data on MongoDB.
 8. Created CRUD API operations and tested all endpoints in Postman.
-9. Pushed backend code to GitHub and deployed it on Vercel, generating a hosted backend API lin.
+9. Pushed backend code to GitHub and deployed it on Vercel, generating a hosted backend API link.
 
 **Frontend:** 
 1. Installed required React, Vite, react-router-dom, bootstrap packages and Created React app using npm create vite@latest.
