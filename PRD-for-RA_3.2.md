@@ -4,8 +4,8 @@
 2. Created Nav component for navigation between pages.
 3. Added Routing using react-router-dom with two routes:
 
-* Reporting page
-* Pending page
+* Reporting page(/)
+* Pending page(/pending)
 
 4. Created ReviewContext file to share data across multiple components, pages.
 5. Wrapped the app with ReviewContext.Provider to provide initialReviewsItems across all components.
