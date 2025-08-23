@@ -12,7 +12,6 @@
 * Used reviewItems.map() instead of initialReviewItems.map() to reflect state updates.
 * Passed reviewItems (not misleading initialItems) in context provider.
 * In Nav, used context to display Pending (unreviewed / total) count.
-* Fixed typo isReviewd → isReviewed.
 * Configured BrowserRouter with two routes: / → Reporting, /pending → Pending.
 * Added key prop to <li> for proper React list rendering.
 * Maintained separation of concerns (App = State + Routing, Nav = Navigation, Context = Global state).
