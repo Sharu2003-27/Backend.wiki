@@ -1,18 +1,12 @@
 # PRD for RA_3.4
 
-Installed react-router-dom for routing.
-Created Nav component for navigation between Report and Pending pages.
-Defined ReviewContext for global state sharing.
-Wrapped App with ReviewContext.Provider to pass reviewItems.
-Implemented useState for managing reviewItems.
-Added toggleReviewItem(url) to update isReviewed status.
-Displayed repositories in list with conditional styling (line-through when reviewed).
-Shown reviewed count using .filter() inside App.
-Used reviewItems.map() instead of initialReviewItems.map() to reflect state updates.
-Passed reviewItems (not misleading initialItems) in context provider.
-In Nav, used context to display Pending (unreviewed / total) count.
-Configured BrowserRouter with two routes: / → Reporting, /pending → Pending.
-Added key prop to
-for proper React list rendering.
-Maintained separation of concerns (App = State + Routing, Nav = Navigation, Context = Global state).
-Ensured immutability while updating state (.map() usage).
+**Refactoring:**
+
+* Refactoring means restructuring or rewriting your code without changing its functionality, but making it cleaner, more efficient, and easier to maintain.
+
+**Uses of Refactoring:**
+
+1. Readability – Easier for you and others to understand.
+2. Reusability – Breaking big components into smaller ones.
+3. Performance – Avoid unnecessary re-renders.
+4. Maintainability – Bugs are easier to fix and features easier to add.
