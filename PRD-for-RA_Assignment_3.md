@@ -6,6 +6,7 @@
 2. Created two routes: 
 
  a> ProductList -> To show product list and added to cart.
+
  b> Cart -> To show added product.
 
 3. Added cart status to navbar.
